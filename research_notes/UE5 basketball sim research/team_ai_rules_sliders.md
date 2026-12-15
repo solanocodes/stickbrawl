@@ -88,7 +88,13 @@ Source access caveat: Operation Sports articles and forums, NBA-Live forums and 
   - Source: [Rudy's doc](https://docs.google.com/document/d/1RKmUNXm3MZyHSmIYPIiV9a5choqSsUv0IFqkE4VXY08/export?format=pdf), linking the [OS "shot defense strength sliders explained" thread](https://forums.operationsports.com/forums/nba-2k-basketball-sliders/842866-shot-defense-strength-sliders-explained.html)
 - [Community] **Defensive Awareness** (attribute slider) "will help on rotations". **Help Defense** strength raises paint help. **Hands** governs deflections and stolen passes — [Rudy's doc](https://docs.google.com/document/d/1RKmUNXm3MZyHSmIYPIiV9a5choqSsUv0IFqkE4VXY08/export?format=pdf)
 - [Community] Defensive "stickiness" is tuned with **Body-Up Sensitivity**, **On-Ball Defense** and **Lateral Quickness** (adjust lateral quickness only as a last resort). **Driving Contact Shot Frequency** together with **Acceleration** decide the "defender halo" on drives: high values give catch-up contact animations, low values let ball handlers break away — [Rudy's doc](https://docs.google.com/document/d/1RKmUNXm3MZyHSmIYPIiV9a5choqSsUv0IFqkE4VXY08/export?format=pdf)
-- [Community] Review notes: teammates on defence "often let opponents drive right past them". One reviewer saw players turn their back to the ball handler, fixed by holding the intense-D trigger — summarised in search results from [Bleacher Report review](https://bleacherreport.com/articles/2852684-nba-2k20-review-gameplay-videos-features-and-impressions) / [WeGotThisCovered review](https://wegotthiscovered.com/gaming/nba-2k20-review/)
+- [Community/press] Review notes from search summaries:
+  - Teammates are inconsistent on defence and "often let opponents drive right past them".
+  - Some players turn their back to the ball handler, which is fixed by holding the intense-D trigger.
+  - The CPU offense was "bumped up" and punishes gambling.
+  - The CPU better fits the style of the team it controls.
+
+  Which review says which could not be pinned down; the candidates are [Bleacher Report](https://bleacherreport.com/articles/2852684-nba-2k20-review-gameplay-videos-features-and-impressions), [WeGotThisCovered](https://wegotthiscovered.com/gaming/nba-2k20-review/), [GodIsAGeek](https://godisageek.com/reviews/nba-2k20-review) and [TheXboxHub](https://www.thexboxhub.com/?p=98064). Treat as anecdotal.
 
 ### Inferences
 - [Inferred] A reimplementation should model each defender as a **per-possession assignment** (man or zone spot) plus a **coverage policy** per action type (on-ball screen: over/under/hedge(hard/soft/catch)/switch/ice/trap/drop; off-ball screen: chase/switch/stay). Help logic is a priority queue: stop the ball at the rim, then tag the roller, then x-out/rotate, then recover. Each step is gated by a defensive-awareness roll and by a global help-strength scalar.
@@ -376,7 +382,7 @@ A pro-style rules engine needs about 40 enforceable rules, grouped as: timing (p
 | Swinging elbows | Violation, even without contact | [U] |
 
 **D. Goaltending / basket interference**
-- NBA prohibits touching the ball once it is on or within the cylinder after hitting the rim. **FIBA allows any player to touch the ball once it has hit the rim** — [NBA.com](https://nba.com/news/international-basketball-101-olympic-vs-nba-rules). A blocked shot on its downward flight before reaching the rim is goaltending in both codes — summarised in search results from [NBC Olympics rules](https://www.nbcolympics.com/news/basketball-101-rules)
+- NBA prohibits touching the ball once it is on or within the cylinder after hitting the rim. **FIBA allows any player to touch the ball once it has hit the rim** — [NBA.com](https://nba.com/news/international-basketball-101-olympic-vs-nba-rules). A blocked shot on its downward flight before reaching the rim is goaltending in both codes. This comes from search summaries of Olympic/NBA rule explainers ([NBC Olympics](https://www.nbcolympics.com/news/basketball-101-rules), [Olympics.com](https://www.olympics.com/ioc/news/olympic-basketball-101-terms-definitions-rules)); the exact source page was not verified
 - Goaltending became a violation in 1944; offensive goaltending/basket interference in 1958 — [Wikipedia](https://en.wikipedia.org/wiki/Rules_of_basketball)
 - [U] NBA detail for the engine:
   - Defensive goaltending or basket interference (ball on its downward flight above rim level with a chance to score; touching the ball in the cylinder; touching the rim/net while the ball is on the rim; slapping the backboard) awards the basket.
